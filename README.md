@@ -12,12 +12,11 @@ Executive, contributing to CRM, ERP and business automation projects.
 
 ### Professional Contributions
 
+### Professional Contributions
+
 <!-- SETU-STATS-START -->
 
-| Project | Commits | Repository |
-| --- | ---: | --- |
-| SetuCRM | 94 | Private |
-| SETU Digital Website | 12 | Private |
+Loading contribution statistics...
 
 <!-- SETU-STATS-END -->
 

@@ -12,8 +12,6 @@ Executive, contributing to CRM, ERP and business automation projects.
 
 ### Professional Contributions
 
-### Professional Contributions
-
 <!-- SETU-STATS-START -->
 
 Loading contribution statistics...

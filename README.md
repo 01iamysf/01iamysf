@@ -14,7 +14,11 @@ Executive, contributing to CRM, ERP and business automation projects.
 
 <!-- SETU-STATS-START -->
 
-Loading contribution statistics...
+| Project | Commits | Repository |
+| :--- | ---: | :--- |
+| [SetuCRM ↗](https://crmsetu.setulink.in/login.php) | 94 | Private |
+| [SETU Digital Website ↗](https://setudigitalsolutions.com) | 52 | Private |
+| **Total** | **146** | |
 
 <!-- SETU-STATS-END -->
 

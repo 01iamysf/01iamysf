@@ -1,4 +1,4 @@
-# Md Yusuf: ## Software Engineer
+# Md Yusuf Software Engineer
 
 My work includes full stack software development, system design & integration,
 server management and production deployments.

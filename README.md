@@ -12,12 +12,32 @@ Executive, contributing to CRM, ERP and business automation projects.
 
 <!-- SETU-STATS-START -->
 
-| Project | Commits |
-| :--- | ---: |
-| [SetuCRM ↗](https://crmsetu.setulink.in/login.php) | 97 |
-| [SETU Digital Website ↗](https://setudigitalsolutions.com) | 69 |
-| Coaching Management System | 33 |
-| **Total** | **199** |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="80%" align="left">Project</th>
+      <th width="20%" align="center">Commits</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left"><a href="https://crmsetu.setulink.in/login.php">SetuCRM ↗</a></td>
+      <td align="center">97</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="https://setudigitalsolutions.com">SETU Digital Website ↗</a></td>
+      <td align="center">69</td>
+    </tr>
+    <tr>
+      <td align="left">Coaching Management System</td>
+      <td align="center">33</td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Total</strong></td>
+      <td align="center"><strong>199</strong></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- SETU-STATS-END -->
 

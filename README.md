@@ -34,11 +34,11 @@ Executive, contributing to CRM, ERP and business automation projects.
     </tr>
     <tr>
       <td align="left">sk-landing</td>
-      <td align="center">13</td>
+      <td align="center">14</td>
     </tr>
     <tr>
       <td align="left"><strong>Total</strong></td>
-      <td align="center"><strong>212</strong></td>
+      <td align="center"><strong>213</strong></td>
     </tr>
   </tbody>
 </table>

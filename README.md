@@ -26,7 +26,7 @@ Executive, contributing to CRM, ERP and business automation projects.
     </tr>
     <tr>
       <td align="left"><a href="https://setudigitalsolutions.com">SETU Digital Website ↗</a></td>
-      <td align="center">69</td>
+      <td align="center">78</td>
     </tr>
     <tr>
       <td align="left">Coaching Management System</td>
@@ -38,7 +38,7 @@ Executive, contributing to CRM, ERP and business automation projects.
     </tr>
     <tr>
       <td align="left"><strong>Total</strong></td>
-      <td align="center"><strong>213</strong></td>
+      <td align="center"><strong>222</strong></td>
     </tr>
   </tbody>
 </table>
